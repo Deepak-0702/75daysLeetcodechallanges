@@ -12,6 +12,8 @@ public:
                 sum+=i;
                 if(sum<=maxSum){
                     count++;
+                }else{
+                    break;
                 }
             }
         }
