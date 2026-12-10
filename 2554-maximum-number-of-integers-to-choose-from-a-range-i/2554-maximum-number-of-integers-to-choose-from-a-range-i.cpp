@@ -1,21 +1,16 @@
 class Solution {
 public:
     int maxCount(vector<int>& banned, int n, int maxSum) {
-        unordered_map<int,int>mp;
-        for(int num:banned){
-            mp[num]++;
-        }
+        unordered_set<int>st(banned.begin(),banned.end());
         int sum=0;
         int count=0;
         for(int i=1;i<=n;i++){
-            if(mp.find(i)==mp.end()){
-
-                if(sum+i<=maxSum){
-                    sum+=i;
-                    count++;
-                }else{
+            if(st.find(i)==st.end()){
+                if(sum+i>maxSum){
                     break;
                 }
+                sum+=i;
+                count++;
             }
         }
         return count;
