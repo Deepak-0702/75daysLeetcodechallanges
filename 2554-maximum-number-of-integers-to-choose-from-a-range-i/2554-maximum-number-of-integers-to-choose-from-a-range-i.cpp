@@ -9,8 +9,9 @@ public:
         int count=0;
         for(int i=1;i<=n;i++){
             if(mp.find(i)==mp.end()){
-                sum+=i;
-                if(sum<=maxSum){
+
+                if(sum+i<=maxSum){
+                    sum+=i;
                     count++;
                 }else{
                     break;
