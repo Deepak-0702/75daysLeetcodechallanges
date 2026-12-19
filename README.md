@@ -162,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2161-partition-array-according-to-given-pivot](https://github.com/Deepak-0702/75daysLeetcodechallanges/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2206-divide-array-into-equal-pairs](https://github.com/Deepak-0702/75daysLeetcodechallanges/tree/master/2206-divide-array-into-equal-pairs) |
 | [2239-find-closest-number-to-zero](https://github.com/Deepak-0702/75daysLeetcodechallanges/tree/master/2239-find-closest-number-to-zero) |
+| [2255-count-prefixes-of-a-given-string](https://github.com/Deepak-0702/75daysLeetcodechallanges/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2256-minimum-average-difference](https://github.com/Deepak-0702/75daysLeetcodechallanges/tree/master/2256-minimum-average-difference) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/Deepak-0702/75daysLeetcodechallanges/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [2295-replace-elements-in-an-array](https://github.com/Deepak-0702/75daysLeetcodechallanges/tree/master/2295-replace-elements-in-an-array) |
@@ -510,6 +511,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1987-number-of-unique-good-subsequences](https://github.com/Deepak-0702/75daysLeetcodechallanges/tree/master/1987-number-of-unique-good-subsequences) |
 | [2063-vowels-of-all-substrings](https://github.com/Deepak-0702/75daysLeetcodechallanges/tree/master/2063-vowels-of-all-substrings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Deepak-0702/75daysLeetcodechallanges/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2255-count-prefixes-of-a-given-string](https://github.com/Deepak-0702/75daysLeetcodechallanges/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2264-largest-3-same-digit-number-in-string](https://github.com/Deepak-0702/75daysLeetcodechallanges/tree/master/2264-largest-3-same-digit-number-in-string) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/Deepak-0702/75daysLeetcodechallanges/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [2390-removing-stars-from-a-string](https://github.com/Deepak-0702/75daysLeetcodechallanges/tree/master/2390-removing-stars-from-a-string) |
