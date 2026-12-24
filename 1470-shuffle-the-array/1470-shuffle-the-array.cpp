@@ -1,15 +1,10 @@
 class Solution {
 public:
     vector<int> shuffle(vector<int>& nums, int n) {
-        int m=nums.size();
-        int i=0;
-        int j=n;
-        vector<int>ans;
-        while(i<n && j<m){
-            ans.push_back(nums[i]);
-            ans.push_back(nums[j]);
-            i++;
-            j++;
+        vector<int>ans(2*n);
+        for(int i=0;i<n;i++){
+            ans[2*i]=nums[i];
+            ans[2*i+1]=nums[i+n];
         }
         return ans;
     }
