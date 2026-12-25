@@ -1,16 +1,12 @@
 class Solution {
 public:
     vector<int> smallerNumbersThanCurrent(vector<int>& nums) {
+        vector<int>temp=nums;
+        sort(temp.begin(),temp.end());
         vector<int>ans;
-        int n=nums.size();
-        for(int i=0;i<n;i++){
-            int count=0; 
-            for(int j=0;j<n;j++){
-                if(j!=i && nums[j]<nums[i]){
-                    count++;
-                }
-            }
-            ans.push_back(count);
+        for(int i=0;i<nums.size();i++){
+            int idx=lower_bound(temp.begin(),temp.end(),nums[i])-temp.begin();
+            ans.push_back(idx);
         }
         return ans;
     }
