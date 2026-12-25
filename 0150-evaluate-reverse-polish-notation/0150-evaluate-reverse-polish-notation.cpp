@@ -2,35 +2,37 @@ class Solution {
 public:
     int evalRPN(vector<string>& tokens) {
         stack<int>st;
-        for(string ch:tokens)
-        {
+        for(string ch:tokens){
             if(ch=="+"){
-                int second=st.top();
+                int sec=st.top();
                 st.pop();
-                int first=st.top();
+                int fir=st.top();
                 st.pop();
-                st.push(first+second);
+                st.push(fir+sec);
+
             }
             else if(ch=="*"){
-                int second=st.top();
+                int sec=st.top();
                 st.pop();
-                int first=st.top();
+                int fir=st.top();
                 st.pop();
-                st.push(first*second);
+                st.push(fir*sec);
             }
             else if(ch=="-"){
-                int second=st.top();
+                int sec=st.top();
                 st.pop();
-                int first=st.top();
+                int fir=st.top();
                 st.pop();
-                st.push(first-second);
+                st.push(fir-sec);
             }
             else if(ch=="/"){
-                int second=st.top();
+                int sec=st.top();
                 st.pop();
-                int first=st.top();
+                int fir=st.top();
                 st.pop();
-                st.push(first/second);
+                if(sec!=0){
+                    st.push(fir/sec);
+                }
             }
             else{
                 st.push(stoi(ch));
