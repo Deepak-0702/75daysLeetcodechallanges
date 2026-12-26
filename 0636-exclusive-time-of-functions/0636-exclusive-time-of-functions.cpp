@@ -6,14 +6,13 @@ public:
         stack<int> st;
         int prevtime=0;
         for(string log:logs){
-            int id=0;
-            int time=0;
+            
             int first=log.find(':');
             int sec=log.find(':',first+1);
 
-            id=stoi(log.substr(0,first));
+            int id=stoi(log.substr(0,first));
             string type=log.substr(first+1,sec-first-1);
-            time=stoi(log.substr(sec+1));
+            int time=stoi(log.substr(sec+1));
 
             if(type=="start"){
                 if(!st.empty()){
