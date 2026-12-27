@@ -5,13 +5,14 @@ public:
         vector<int>ans(n,0);
         stack<int>st;
         for(int i=0;i<n;i++){
-            while(!st.empty()&& temperatures[i]>temperatures[st.top()]){
-                int previdx=st.top();
+            while(!st.empty() && temperatures[i]>temperatures[st.top()]){
+                int prevIdx=st.top();
                 st.pop();
-                ans[previdx]=i-previdx;
+                ans[prevIdx]=i-prevIdx;
             }
             st.push(i);
         }
         return ans;
     }
+
 };
