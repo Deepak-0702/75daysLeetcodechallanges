@@ -8,7 +8,9 @@ stack<int>s1,s2;
     void push(int x) {
         s1.push(x);
     }
-    
+    //jaise stack jo hai vo lifo me work karta hai 
+    //aur queue jo hai vo FIFO pe tho isiliye s1 and s2;
+    //liya tak ordere reverse karke usko duare stack me daal sake
     int pop() {
         if(s2.empty()){
             while(!s1.empty()){
